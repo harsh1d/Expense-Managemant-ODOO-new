@@ -369,7 +369,7 @@ async def process_receipt_ocr(file: UploadFile = File(...), current_user: User =
             api_key=emergent_key,
             session_id=f"ocr_{uuid.uuid4()}",
             system_message="You are an expense receipt OCR assistant. Extract expense information from receipt images and return structured JSON data."
-        ).with_model("openai", "gpt-4o")
+        ).with_model("gemini", "gemini-2.0-flash")
         
         image_file = FileContentWithMimeType(
             file_path=temp_path,
