@@ -1,0 +1,68 @@
+{
+  "timestamp": "2025-10-04T08:04:41.434925",
+  "total_tests": 12,
+  "passed_tests": 10,
+  "success_rate": 83.33333333333334,
+  "results": [
+    {
+      "test": "User Registration",
+      "status": "PASSED",
+      "details": "Expected 200, got 200"
+    },
+    {
+      "test": "User Login",
+      "status": "PASSED",
+      "details": "Expected 200, got 200"
+    },
+    {
+      "test": "Get Current User",
+      "status": "PASSED",
+      "details": "Expected 200, got 200"
+    },
+    {
+      "test": "Create Expense",
+      "status": "PASSED",
+      "details": "Expected 200, got 200"
+    },
+    {
+      "test": "Get Expenses",
+      "status": "PASSED",
+      "details": "Expected 200, got 200"
+    },
+    {
+      "test": "Create User",
+      "status": "PASSED",
+      "details": "Expected 200, got 200"
+    },
+    {
+      "test": "Get Users",
+      "status": "PASSED",
+      "details": "Expected 200, got 200"
+    },
+    {
+      "test": "Approve Expense",
+      "status": "PASSED",
+      "details": "Expected 200, got 200"
+    },
+    {
+      "test": "Get Countries",
+      "status": "PASSED",
+      "details": "Expected 200, got 200"
+    },
+    {
+      "test": "OCR Receipt Processing",
+      "status": "FAILED",
+      "details": "Expected 200, got 500"
+    },
+    {
+      "test": "Unauthorized Access",
+      "status": "FAILED",
+      "details": "Expected 401, got 403"
+    },
+    {
+      "test": "Invalid Endpoint",
+      "status": "PASSED",
+      "details": "Expected 404, got 404"
+    }
+  ]
+}
